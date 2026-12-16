@@ -10,3 +10,6 @@ venv/
 .venv/
 __pycache__/
 *.zip
+
+ProjetJpaMilia.pdf
+vente_velos.sql
