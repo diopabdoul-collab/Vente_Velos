@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: ept-vente-velo-api
+  datasource:
+    url: jdbc:mysql://localhost:3306/${DB_NAME:vente_velos}
+    username: ${DB_USER:root}
+    password: ${DB_PWD:}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+       show-sql: true
+server:
+  port: 8090
+logging:
+  level:
+    root: warn
+    sn:
+      edu:
+        ept: trace
